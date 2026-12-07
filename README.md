@@ -30,7 +30,7 @@
 ---
 
 ## 💬 **Contact Me**
-- **Blog**: [CanonicaliTY.top](https://CanonicaliTY.top)
+- **Blog**: [canonicality.uk](https://canonicality.uk)
 - **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/tingyu-chen-42114b332/)
-- **Telegram**：[CanonicalMY](https://t.me/canonicalmy)
+- **Telegram**：[Canonicality](https://t.me/canonicalmy)
 
