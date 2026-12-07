@@ -32,5 +32,5 @@
 ## 💬 **Contact Me**
 - **Blog**: [canonicality.uk](https://canonicality.uk)
 - **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/tingyu-chen-42114b332/)
-- **Email**：contact@hazuki.com
+- **Email**：contact@hazuki.uk
 
